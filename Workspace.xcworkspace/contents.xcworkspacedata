@@ -342,6 +342,15 @@
          location = "group:Bookshelf.md">
       </FileRef>
       <FileRef
+         location = "group:Services.md">
+      </FileRef>
+      <FileRef
+         location = "group:Tutoring.md">
+      </FileRef>
+      <FileRef
+         location = "group:Freelancing.md">
+      </FileRef>
+      <FileRef
          location = "group:blog.md">
       </FileRef>
    </Group>
