@@ -1,0 +1,22 @@
+- title: Education
+  type: time_table
+  contents:
+    - title: MSc Computer Science
+      institution: The American University in Cairo | Cairo, Egypt
+      year: Jan 2026 - Dec 2028
+      
+    - title: BSc Computer Science
+      institution: Concordia University | Montréal, Canada
+      year: Sept 2018 - May 2024
+
+- title: Experience
+  type: time_table
+  contents:
+    - title: ACSD Invigilator | Concordia University
+      year: Sept 2024 - May 2025
+      description:
+        -
+    - title: Teaching Assistant
+      year: Jan 2023 - August 2024
+      description:
+        - Led weekly lab sessions, explaining complex computer graphics topics to a diverse student body, while offering individualized support to help students understand and apply concepts in their projects and assignments
