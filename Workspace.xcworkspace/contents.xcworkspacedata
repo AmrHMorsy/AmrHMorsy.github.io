@@ -5,6 +5,13 @@
       location = "group:_config.yml">
    </FileRef>
    <Group
+      location = "group:_data"
+      name = "_data">
+      <FileRef
+         location = "group:cv.yml">
+      </FileRef>
+   </Group>
+   <Group
       location = "group:_projects"
       name = "_projects">
       <FileRef
@@ -340,6 +347,9 @@
       </FileRef>
       <FileRef
          location = "group:Bookshelf.md">
+      </FileRef>
+      <FileRef
+         location = "group:Resume&#x301;.md">
       </FileRef>
       <FileRef
          location = "group:Services.md">
