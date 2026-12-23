@@ -15,7 +15,9 @@
         <div class="card-body">
           <h3 class="card-title">{{ project.title }}</h3>
           <h6 class="secondaryText"><b><i>{{ project.category }}</i></b></h6>
-          <h6 class="project-technologies"><b>{{ project.technologies }}</b></h6>
+          <h6 class="project-technologies">
+              <b>{{ project.technologies | join: " &nbsp;&middot;&nbsp; " }}</b>
+          </h6>
           <br>
           <!-- <h6>{{ project.description }}</h6> -->
           <p class="card-text">{{ project.description }}</p>

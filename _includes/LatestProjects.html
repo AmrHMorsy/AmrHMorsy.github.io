@@ -18,7 +18,9 @@
                   </a>
                 </h5>
                 <h6 class="secondaryText"><b><i>{{ project.category }}</i></b></h6>
-                <h6 class="project-technologies"><b>{{ project.technologies }}</b></h6>
+                <h6 class="project-technologies">
+                    <b>{{ project.technologies | join: " &nbsp;&middot;&nbsp; " }}</b>
+                </h6>
                 <br>
                 <p class="project-description">{{ project.description }}</p>
                 <img
@@ -54,7 +56,9 @@
                 </a>
               </h5>
               <h6 class="secondaryText"><b><i>{{ project.category }}</i></b></h6>
-              <h6 class="project-technologies"><b>{{ project.technologies }}</b></h6>
+              <h6 class="project-technologies">
+                  <b>{{ project.technologies | join: " &nbsp;&middot;&nbsp; " }}</b>
+              </h6>
               <br>
               <p class="project-description">{{ project.description }}</p>
               <img
