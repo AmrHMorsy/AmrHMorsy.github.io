@@ -331,34 +331,7 @@
          location = "group:about.md">
       </FileRef>
       <FileRef
-         location = "group:Publications.md">
-      </FileRef>
-      <FileRef
          location = "group:Projects.md">
-      </FileRef>
-      <FileRef
-         location = "group:Games.md">
-      </FileRef>
-      <FileRef
-         location = "group:Books.md">
-      </FileRef>
-      <FileRef
-         location = "group:Videos.md">
-      </FileRef>
-      <FileRef
-         location = "group:Bookshelf.md">
-      </FileRef>
-      <FileRef
-         location = "group:Resume&#x301;.md">
-      </FileRef>
-      <FileRef
-         location = "group:Services.md">
-      </FileRef>
-      <FileRef
-         location = "group:Tutoring.md">
-      </FileRef>
-      <FileRef
-         location = "group:Freelancing.md">
       </FileRef>
       <FileRef
          location = "group:blog.md">
