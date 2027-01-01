@@ -2,8 +2,14 @@
  * Themes
  ******************************************************************************/
 
+  
+    
+      
+
+
 :root {
   --global-bg-color: #{$white-color};
+  --navbar-global-bg-color: #{$white-color};
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #{$black-color};
   --global-text-color-light: #{$black-color};
@@ -56,6 +62,7 @@
 
 html[data-theme='dark'] {
   --global-bg-color: #{$grey-color-dark};
+  --navbar-global-bg-color: #{$grey-color-dark};
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #{$grey-color-light};
