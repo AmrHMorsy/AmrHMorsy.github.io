@@ -5,13 +5,6 @@
       location = "group:_config.yml">
    </FileRef>
    <Group
-      location = "group:_data"
-      name = "_data">
-      <FileRef
-         location = "group:cv.yml">
-      </FileRef>
-   </Group>
-   <Group
       location = "group:_projects"
       name = "_projects">
       <FileRef
@@ -19,76 +12,8 @@
       </FileRef>
    </Group>
    <Group
-      location = "group:_games"
-      name = "_games">
-   </Group>
-   <Group
       location = "group:_books"
       name = "_books">
-   </Group>
-   <Group
-      location = "group:_bookshelf"
-      name = "_bookshelf">
-      <FileRef
-         location = "group:AgnesGrey.md">
-      </FileRef>
-      <FileRef
-         location = "group:Stoner.md">
-      </FileRef>
-      <FileRef
-         location = "group:LookingforAlaska.md">
-      </FileRef>
-      <FileRef
-         location = "group:Disgrace.md">
-      </FileRef>
-      <FileRef
-         location = "group:TheBellJar.md">
-      </FileRef>
-      <FileRef
-         location = "group:TheShining.md">
-      </FileRef>
-      <FileRef
-         location = "group:Carrie.md">
-      </FileRef>
-      <FileRef
-         location = "group:WhiteNights.md">
-      </FileRef>
-      <FileRef
-         location = "group:TheDeathOfIvanIlych.md">
-      </FileRef>
-      <FileRef
-         location = "group:MathematicianLament.md">
-      </FileRef>
-      <FileRef
-         location = "group:TeachYourClassOff.md">
-      </FileRef>
-      <FileRef
-         location = "group:JaneEyre.md">
-      </FileRef>
-      <FileRef
-         location = "group:TheFaultInOurStars.md">
-      </FileRef>
-      <FileRef
-         location = "group:VeronicaDecidesToDie.md">
-      </FileRef>
-      <FileRef
-         location = "group:TheAlchemist.md">
-      </FileRef>
-      <FileRef
-         location = "group:Sapiens.md">
-      </FileRef>
-      <FileRef
-         location = "group:Miramar.md">
-      </FileRef>
-      <FileRef
-         location = "group:LonesomeDove.md">
-      </FileRef>
-      <FileRef
-         location = "group:TheAlgorithmicBeautyofPlants.md">
-      </FileRef>
-      <FileRef
-         location = "group:Godel.md">
-      </FileRef>
    </Group>
    <Group
       location = "group:_includes"
